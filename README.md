@@ -1,64 +1,37 @@
-# Worldwide News API
+# Worldwide News API — Node.js Express Headlines
 
-**Worldwide News API** is a comprehensive and easy-to-use API that allows users to access the latest news headlines, articles, and updates from various countries and sources around the globe. Built using **Express.js**, **Axios**, and **Cheerio**, this API is designed for developers looking to integrate global news into their applications.
+[![GitHub stars](https://img.shields.io/github/stars/Sohranikhan/worldwide-news-api?style=social)](https://github.com/Sohranikhan/worldwide-news-api/stargazers) [![GitHub forks](https://img.shields.io/github/forks/Sohranikhan/worldwide-news-api?style=social)](https://github.com/Sohranikhan/worldwide-news-api/network/members)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## Table of Contents
+**Global headlines, one API call away.**
 
-- [Overview](#overview)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Getting Started](#getting-started)
-- [Installation](#installation)
-- [Usage](#usage)
-- [API Endpoints](#api-endpoints)
-- [Contributing](#contributing)
-- [License](#license)
+## 📖 Overview
 
-## Overview
+A lightweight **Node.js + Express API for worldwide news**. It exposes simple REST endpoints for global headlines so frontends, dashboards and bots can display current stories from around the world without scraping.
 
-The Worldwide News API makes it easy to gather news from different regions and sources. It scrapes the latest articles from a variety of reputable news websites and aggregates them into a simple JSON format, allowing users to access headlines and article summaries effortlessly. This API is ideal for creating news applications, dashboards, or simply keeping up-to-date with global events.
+## ✨ Features
 
-## Features
+- Worldwide headline endpoints
+- Clean Express REST structure
+- Deploy anywhere Node.js runs
 
-- 🌍 **Global News Coverage**: Access news from various countries and regions.
-- 📰 **Latest Headlines**: Get the most recent articles from top news websites.
-- 🔍 **Search Functionality**: Search for news articles using keywords.
-- 📅 **Category-Based News**: Fetch news based on categories like technology, sports, business, and more.
-- 🚀 **Fast and Reliable**: Uses Axios and Cheerio for efficient data scraping and processing.
-- 📱 **JSON Response**: Returns news data in a clean JSON format for easy integration into any project.
+## 🚀 Getting Started
 
-## Technologies Used
-
-- **Express.js**: A web framework for Node.js to handle API routes.
-- **Axios**: For making HTTP requests to fetch HTML content from news websites.
-- **Cheerio**: For parsing and scraping data from the HTML content.
-
-## Getting Started
-
-Follow the instructions below to set up the project on your local machine.
-
-### Prerequisites
-
-- Node.js and npm installed on your system.
-
-### Installation
-
-1. **Clone the repository**:
-
-   ```bash
-   git clone https://github.com/your-username/worldwide-news-api.git
-
-### Navigate to the project directory:
-
-
+```bash
+git clone https://github.com/Sohranikhan/worldwide-news-api.git
 cd worldwide-news-api
-
-### Install dependencies:
-
 npm install
+node index.js
+```
 
-### Start the server:
+## 🛠️ Tech Stack
 
-npm start
+Built with **Node.js, Express, JavaScript**.
 
-The API will start running on http://localhost:3000.
+## 🔍 Keywords
+
+worldwide news API, global headlines API Node.js, Express news API example.
+
+---
+
+Built by [Amir Sohail](https://github.com/Sohranikhan) · ⭐ Star this repo if you find it useful! · Explore more projects on [my portfolio](https://github.com/Sohranikhan/Amir-Sohail-Full-Stack-Developer-Portfolio).
